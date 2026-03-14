@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f97316;
+  /* orange-500 */
+  --color-primary-hover: #ea580c;
+  /* orange-600 */
+  --color-secondary: #ffffff;
+  --color-accent: #1f2937;
+  /* gray-800 */
+  --color-accent-light: #374151;
+  /* gray-700 */
+}
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-accent bg-gray-50 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
